@@ -1,0 +1,11 @@
+# publish only the project files
+*
+!.gitignore
+!README.md
+!setup.sh
+!tiny-isp-architecture.gif
+!tiny-isp-architecture.png
+!docs/
+!docs/screenshots/
+!docs/screenshots/*.png
+!.gitattributes
